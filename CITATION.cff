@@ -1,0 +1,41 @@
+cff-version: 1.2.0
+message: "Se você usa estes dados ou código, cite o artigo correspondente e este depósito."
+title: "Produtos naturais como matéria-prima para materiais eletro-ópticos e absorvedores — revisão de escopo"
+type: dataset
+authors:
+  - family-names: "Assumpção"
+    given-names: "Josué Caleb Mendes da Silva de"
+    orcid: "https://orcid.org/0009-0008-9491-2575"
+    affiliation: "Universidade Federal do Pará"
+  - family-names: "Sousa"
+    given-names: "Delvek da Silva Venceslau de"
+    orcid: "https://orcid.org/0000-0002-4542-3926"
+    affiliation: "Universidade Federal do Pará"
+  - family-names: "Serrão"
+    given-names: "Maylson de Sousa"
+    orcid: "https://orcid.org/0009-0004-5998-2843"
+    affiliation: "Universidade Federal do Pará"
+  - family-names: "Barbosa"
+    given-names: "Carlos Lucas Vieira"
+    orcid: "https://orcid.org/0009-0007-7839-0749"
+    affiliation: "Universidade Federal do Pará"
+  - family-names: "Francês"
+    given-names: "Carlos Renato Lisboa"
+    orcid: "https://orcid.org/0000-0003-0305-7662"
+    affiliation: "Universidade Federal do Pará"
+  - family-names: "Costa"
+    given-names: "Allan Douglas Bento da"
+    orcid: "https://orcid.org/0000-0002-7068-8889"
+    affiliation: "Universidade Federal Rural da Amazônia"
+  - family-names: "Brasil"
+    given-names: "Davi do Socorro Barros"
+    orcid: "https://orcid.org/0000-0002-1461-7306"
+    affiliation: "Universidade Federal do Pará"
+doi: "10.5281/zenodo.25203837"
+license: CC-BY-4.0
+keywords:
+  - revisão de escopo
+  - produtos naturais
+  - materiais eletro-ópticos
+  - absorvedores
+  - reprodutibilidade
