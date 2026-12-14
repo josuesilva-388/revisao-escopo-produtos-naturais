@@ -1,0 +1,9 @@
+AUDITORIA DO CORPUS - 152 DOIs (executado 14/12/2026)
+DOIs resolvidos no CrossRef: 152 de 152
+Falhas de resolucao: 0
+Registros com resumo disponivel: 61 (40%)
+Registros retratados detectados: 0
+Divergencias titulo/revista: 0
+Flags totais: 0
+
+DETALHE DAS FLAGS:
