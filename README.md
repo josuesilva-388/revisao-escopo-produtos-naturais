@@ -43,9 +43,18 @@ leitura de resumo. Corpus final: 164 registros únicos verificados,
     python src/metrics/amostra_validacao.py  # amostra p/ avaliadores
     python src/metrics/kappa_ic95.py      # após preencher a planilha
 
+## Autores
+
+Josué Caleb Mendes da Silva de Assumpção (UFPA) · Delvek da Silva
+Venceslau de Sousa (UFPA) · Maylson de Sousa Serrão (UFPA) · Carlos
+Lucas Vieira Barbosa (UFPA) · Carlos Renato Lisboa Francês (UFPA) ·
+Allan Douglas Bento da Costa (UFRA) · Davi do Socorro Barros Brasil
+(UFPA)
+
 ## Como citar
 
-(citação do artigo a preencher após submissão)
+Ver `CITATION.cff` — o GitHub exibe "Cite this repository" com os sete
+autores; versão arquivada com DOI 10.5281/zenodo.25203837.
 
 ## Licença / contato
 
