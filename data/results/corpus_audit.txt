@@ -1,0 +1,9 @@
+CORPUS AUDIT - 152 DOIs (run 14/12/2026)
+DOIs resolved on CrossRef: 152 of 152
+Resolution failures: 0
+Records with abstract available: 61 (40%)
+Retracted records detected: 0
+Title/journal divergences: 0
+Total flags: 0
+
+FLAG DETAILS:
