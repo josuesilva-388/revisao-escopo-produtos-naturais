@@ -1,61 +1,62 @@
-# Produtos naturais como matéria-prima para materiais eletro-ópticos e absorvedores — revisão de escopo
+# Natural products as raw material for electro-optic and absorber materials — scoping review
 
-Repositório de dados e código da revisão de escopo que mapeia a contribuição de
-produtos naturais (carotenoides, antocianinas, curcuminoides, quinonas,
-chalconas, porfirinas e produtos naturais marinhos) como matéria-prima para
-materiais eletro-ópticos e absorvedores/limitadores ópticos, com foco nas
-janelas de telecomunicações (1310 e 1550 nm).
+Data and code repository of the scoping review that maps the contribution of
+natural products (carotenoids, anthocyanins, curcuminoids, quinones,
+chalcones, porphyrins and marine natural products) as raw material for
+electro-optic and absorber/optical-limiter materials, focusing on the
+telecommunication windows (1310 and 1550 nm).
 
-## Resumo do pipeline
+## Pipeline summary
 
-Busca assistida por IA na API do CrossRef em cinco blocos temáticos
-(19 consultas), deduplicação por DOI, triagem por regras explícitas com motivo
-de exclusão registrado, verificação de metadados registro a registro e
-quantificação da matriz de lacunas pelo Índice de Cobertura de Evidência (ICE).
-Busca adicional no OpenAlex incorporou 12 registros pertinentes confirmados por
-leitura de resumo. Corpus final: 164 registros únicos verificados,
-119 elegíveis.
+AI-assisted search on the CrossRef API across five thematic blocks
+(19 queries), DOI-based deduplication, screening by explicit rules with
+recorded exclusion reason, record-by-record metadata verification, and
+gap-matrix quantification through the Evidence Coverage Index (ICE).
+An additional OpenAlex search incorporated 12 relevant records confirmed by
+abstract reading. Final corpus: 164 unique verified records,
+119 eligible.
 
-## Estrutura
+## Structure
 
-    src/agents/      busca.py, triagem.py, verificacao.py (os três agentes),
-                     triagem_3x.py (P5), busca_openalex.py (P6),
-                     busca_dirigida*.py, pre_dedup.py, diff_corpus.py
-    src/metrics/     ice.py (ICE por classe e por etapa),
-                     amostra_validacao.py (amostra semente 42),
-                     kappa_ic95.py (kappa, sensibilidade, especificidade, IC95%)
-    src/figures/     figura1_prisma.py, figura2_distribuicoes.py
-    data/raw/        respostas brutas da API
-    data/processed/  corpus_164_decisoes.csv, amostra_avaliadores.csv,
-                     amostra_gabarito_ia.csv
-    data/results/    openalex_novos_131.csv, referencias_fora_corpus.csv,
-                     auditoria_corpus.txt
-    prompts/         prompts_e_parametros.md
-    notebooks/       (vazio nesta versão)
+    src/agents/      search.py, screening.py, verification.py (the three agents),
+                     screening_3x.py (P5), openalex_search.py (P6),
+                     targeted_search*.py, pre_dedup.py, corpus_diff.py
+    src/metrics/     ice.py (ICE per class and per step),
+                     validation_sample.py (seed-42 sample),
+                     kappa_ci95.py (kappa, sensitivity, specificity, 95% CI)
+    src/figures/     figure1_prisma.py, figure2_distributions.py
+    data/raw/        raw API responses
+    data/processed/  corpus_164_decisions.csv, evaluator_sample.csv,
+                     ai_answer_key.csv
+    data/results/    openalex_new_131.csv, references_outside_corpus.csv,
+                     corpus_audit.txt
+    prompts/         prompts_and_parameters.md
 
-## Como reproduzir
+## How to reproduce
 
-    python src/agents/busca.py            # busca CrossRef (gera corpus)
-    python src/agents/triagem.py          # decisão + motivo por registro
-    python src/agents/verificacao.py      # resolve os 152 DOIs
-    python src/agents/triagem_3x.py       # concordância das 3 execuções
-    python src/agents/busca_openalex.py   # busca adicional (P6)
-    python src/metrics/amostra_validacao.py  # amostra p/ avaliadores
-    python src/metrics/kappa_ic95.py      # após preencher a planilha
+Run from the repository root (scripts use repo-relative paths):
 
-## Autores
+    python src/agents/search.py              # CrossRef search (builds corpus)
+    python src/agents/screening.py           # decision + reason per record
+    python src/agents/verification.py        # resolves the corpus DOIs
+    python src/agents/screening_3x.py        # agreement of the 3 runs
+    python src/agents/openalex_search.py     # additional search (P6)
+    python src/metrics/validation_sample.py  # sample for evaluators
+    python src/metrics/kappa_ci95.py         # after filling the spreadsheet
+
+## Authors
 
 Josué Caleb Mendes da Silva de Assumpção (UFPA) · Delvek da Silva
 Venceslau de Sousa (UFPA) · Maylson de Sousa Serrão (UFPA) · Carlos
 Lucas Vieira Barbosa (UFPA) · Allan Douglas Bento da Costa (UFRA) ·
 Davi do Socorro Barros Brasil (UFPA)
 
-## Como citar
+## How to cite
 
-Ver `CITATION.cff` — o GitHub exibe "Cite this repository" com os seis
-autores; versão arquivada com DOI 10.5281/zenodo.25203837.
+See `CITATION.cff` — GitHub displays "Cite this repository" with the six
+authors; archived version under DOI 10.5281/zenodo.25203837.
 
-## Licença / contato
+## License / contact
 
-Scripts em Python 3.11 (stdlib + pandas/numpy/matplotlib). Sem credenciais nem
-chaves de API versionadas. Dúvidas: autores do artigo.
+Python 3.11 scripts (stdlib + pandas/numpy/matplotlib). No credentials or
+API keys versioned. Questions: article authors.
