@@ -54,7 +54,7 @@ Davi do Socorro Barros Brasil (UFPA)
 ## How to cite
 
 See `CITATION.cff` — GitHub displays "Cite this repository" with the six
-authors; archived version under DOI 10.5281/zenodo.25203837.
+authors; archived version under DOI 10.5281/zenodo.25203836.
 
 ## License / contact
 
