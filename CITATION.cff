@@ -1,6 +1,6 @@
 cff-version: 1.2.0
-message: "Se você usa estes dados ou código, cite o artigo correspondente e este depósito."
-title: "Produtos naturais como matéria-prima para materiais eletro-ópticos e absorvedores — revisão de escopo"
+message: "If you use these data or code, please cite the corresponding article and this deposit."
+title: "Natural products as raw material for electro-optic and absorber materials — scoping review"
 type: dataset
 authors:
   - family-names: "Assumpção"
@@ -30,8 +30,8 @@ authors:
 doi: "10.5281/zenodo.25203837"
 license: CC-BY-4.0
 keywords:
-  - revisão de escopo
-  - produtos naturais
-  - materiais eletro-ópticos
-  - absorvedores
-  - reprodutibilidade
+  - scoping review
+  - natural products
+  - electro-optic materials
+  - absorbers
+  - reproducibility
