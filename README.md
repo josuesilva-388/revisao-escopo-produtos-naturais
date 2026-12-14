@@ -12,7 +12,9 @@ Busca assistida por IA na API do CrossRef em cinco blocos temáticos
 (19 consultas), deduplicação por DOI, triagem por regras explícitas com motivo
 de exclusão registrado, verificação de metadados registro a registro e
 quantificação da matriz de lacunas pelo Índice de Cobertura de Evidência (ICE).
-Corpus final: 152 registros únicos verificados, 107 elegíveis.
+Busca adicional no OpenAlex incorporou 12 registros pertinentes confirmados por
+leitura de resumo. Corpus final: 164 registros únicos verificados,
+119 elegíveis.
 
 ## Estrutura
 
@@ -24,7 +26,7 @@ Corpus final: 152 registros únicos verificados, 107 elegíveis.
                      kappa_ic95.py (kappa, sensibilidade, especificidade, IC95%)
     src/figures/     figura1_prisma.py, figura2_distribuicoes.py
     data/raw/        respostas brutas da API
-    data/processed/  corpus_152_decisoes.csv, amostra_avaliadores.csv,
+    data/processed/  corpus_164_decisoes.csv, amostra_avaliadores.csv,
                      amostra_gabarito_ia.csv
     data/results/    openalex_novos_131.csv, referencias_fora_corpus.csv,
                      auditoria_corpus.txt
