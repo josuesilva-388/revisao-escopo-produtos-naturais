@@ -47,13 +47,12 @@ leitura de resumo. Corpus final: 164 registros únicos verificados,
 
 Josué Caleb Mendes da Silva de Assumpção (UFPA) · Delvek da Silva
 Venceslau de Sousa (UFPA) · Maylson de Sousa Serrão (UFPA) · Carlos
-Lucas Vieira Barbosa (UFPA) · Carlos Renato Lisboa Francês (UFPA) ·
-Allan Douglas Bento da Costa (UFRA) · Davi do Socorro Barros Brasil
-(UFPA)
+Lucas Vieira Barbosa (UFPA) · Allan Douglas Bento da Costa (UFRA) ·
+Davi do Socorro Barros Brasil (UFPA)
 
 ## Como citar
 
-Ver `CITATION.cff` — o GitHub exibe "Cite this repository" com os sete
+Ver `CITATION.cff` — o GitHub exibe "Cite this repository" com os seis
 autores; versão arquivada com DOI 10.5281/zenodo.25203837.
 
 ## Licença / contato
