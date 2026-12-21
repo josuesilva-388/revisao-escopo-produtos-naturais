@@ -18,6 +18,7 @@ abstract reading. Final corpus: 164 unique verified records,
 
 ## Structure
 
+    protocol.md      review protocol (objective, criteria, search, screening)
     src/agents/      search.py, screening.py, verification.py (the three agents),
                      screening_3x.py (P5), openalex_search.py (P6),
                      targeted_search*.py, pre_dedup.py, corpus_diff.py
