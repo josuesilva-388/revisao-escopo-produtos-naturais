@@ -1,6 +1,7 @@
 # Prompts and parameters of the AI-assisted screening
 
-Pipeline executed with the Claude assistant (Anthropic), operated via CLI.
+Pipeline executed with the assistant model Claude (Anthropic), operated
+via command-line interface (CLI).
 The screening does not depend on free-form model prompting: the criteria are
 encoded explicitly and deterministically in `src/agents/screening.py`
 (EXCLUDE and MOVE dictionaries, per-DOI decision and reason recorded per
